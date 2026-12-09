@@ -1,0 +1,7 @@
+{
+  "services": [
+    {"service": "checkout-api", "region": "us-east", "status": "UP", "latency_ms": 142, "error_rate": 0.002, "checked_at": "2026-11-02T14:00:00Z"},
+    {"service": "payments-api", "region": "us-east", "status": "DEGRADED", "latency_ms": 2210, "error_rate": 0.041, "checked_at": "2026-11-02T14:00:00Z"},
+    {"service": "inventory-api", "region": "us-west", "status": "UP", "latency_ms": 98, "error_rate": 0.0, "checked_at": "2026-11-02T14:00:00Z"}
+  ]
+}
